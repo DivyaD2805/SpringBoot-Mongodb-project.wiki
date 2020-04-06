@@ -2,18 +2,26 @@
 <h2>SPRINGBOOT-MONGODB-PROJECT</h2>
 <h3>A Restful webservice  using SpringBoot and mongodb.</h3>
 
-<b>step 1</b>: mongodb and intellij or eclispse should be installed in system. <br>
+<h2>Getting Started</h2>
+<h3>SPRING BOOT</h3>
+Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications that you can "just run". <br>
+We take an opinionated view of the Spring platform and third-party libraries so you can get started with minimum fuss.<br>
+Most Spring Boot applications need minimal Spring configuration.<br>
+<h3>Prerequisites</h3>
+mongodb and intellij or eclispse should be installed in system. <br>
   link to download mongodb -> https://www.mongodb.com/download-center/community <br>
   link to download intellij -> https://www.jetbrains.com/idea/download/#section=windows <br>
   link to download eclipse -> https://www.eclipse.org/downloads <br>
+<h2>STEPS</h2>
+<b>step 1</b>: The above mentioned prerequisites should be present.
 <b>step 2</b>: spring plugin should be installed in your selected editor <br>
-<b>step 1</b>: create a spring started booter project. GroupId, ArtifcatId, project name, project description should be filled while creating the project. <br>
-step 4: select dependencies, for this project selecet web and mongodb dependency and click next.The project is created with nessceary jar files and libraries. <br>
-step 5: In pom.xml you can verify the dependencies you included. <br>
-step 6: To link mongodb to the project write the following code in application.properties which is under resources folder. <br>
+<b>step 3</b>: create a spring started booter project. GroupId, ArtifcatId, project name, project description should be filled while creating the project. <br>
+<b>step 4</b>: select dependencies, for this project selecet web and mongodb dependency and click next.The project is created with nessceary jar files and libraries. <br>
+<b>step 5</b>: In pom.xml you can verify the dependencies you included. <br>
+<b>step 6</b>: To link mongodb to the project write the following code in application.properties which is under resources folder. <br>
         <pre><code>spring.data.mongodb.uri=mongodb://localhost:27017/test</code></pre> 
          Here test is the Database name creadted in mongodb. <br>
-step 7: create a new class Student under com.example.demo.model package and put the student.java file present in the repository. <br>
+<b>step 7</b>: create a new class Student under com.example.demo.model package and put the student.java file present in the repository. <br>
 <pre><code> 
 package com.example.demo.model;
 import org.springframework.data.annotation.Id;
@@ -78,7 +86,7 @@ public class Student {
     }
 }
 </code></pre>
-step 8: create a new interface Repository under com.example.demo.Repository package and put the  studentrepository.java file from the repository.<br>
+<b>step 8</b>: create a new interface Repository under com.example.demo.Repository package and put the  studentrepository.java file from the repository.<br>
 <pre><code>
 package com.example.demo.Repository;
 import org.springframework.data.mongodb.repository.MongoRepository;
@@ -90,7 +98,7 @@ public interface StudentRepository extends MongoRepository<Student, String>{
      Student findByUsn(String usn);
 }
 </code></pre>
-step 9. create new class studentservice under com.example.demo.service package and put the code from studentservice.java file from the repository.
+<b>step 9</b>: create new class studentservice under com.example.demo.service package and put the code from studentservice.java file from the repository.
 <pre><code>
 package com.example.demo.Service;
 import java.util.List;
@@ -153,7 +161,7 @@ public class StudentService {
     }
 }
 </code></pre>
-step 10: create a new class studentcontroller under com.example.demo.controller package and put the code from the studentcontroller.java file from repository. <br>
+<b>step 10</b>: create a new class studentcontroller under com.example.demo.controller package and put the code from the studentcontroller.java file from repository. <br>
 <pre><code>
 package com.example.demo.Controller;
 import java.util.List;
@@ -226,20 +234,18 @@ public class StudentController {
     }
 }
 </code></pre>
-step 11: select studentapplication.java file and run it as it contains the main method.<br> <br> <br>
+<b>step 11</b>: select studentapplication.java file and run it as it contains the main method.<br> <br> <br>
+<h2>Running Tests</h2>
 
-
-*Running Tests* <br>
-
- *1. In Web Browser* <br>
-url -> http://localhost:8080/student/ <br>
+ <h3>1. In Web Browser</h3>
+url ->  <a href="http://localhost:8080/student/">http://localhost:8080/student/</a><br>
 For Post -> http://localhost:8080/student/create?firstName=nithya&lastName=VC&age=21&sem=6&sec=A&usn=1js17is041 <br>
 For Update -> http://localhost:8080/student/update?firstName=divya&lastName=A&age=100&sem=8&sec=Z&usn=1js17is010 <br>
 For delete -> http://localhost:8080/student/delete?firstName=divya <br>
 For get -> http://localhost:8080/student/ <br>
 For getting by firstname -> http://localhost:8080/student/firstname/nith <br> <br>
 
- *2. In Postman* <br>
+ <h3>2. In Postman</h3>
 url -> http://localhost:8080/student/ <br>
 For Post : url -> http://localhost:8080/student/ <br>
            Body -> <pre><code>{
