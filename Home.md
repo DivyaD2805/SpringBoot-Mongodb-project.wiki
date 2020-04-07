@@ -7,6 +7,19 @@
 Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications that you can "just run". <br>
 We take an opinionated view of the Spring platform and third-party libraries so you can get started with minimum fuss.<br>
 Most Spring Boot applications need minimal Spring configuration.<br>
+<h2>Annotations</h2>
+<b>@Autowired:</b> It is only applied to the bean property setter methods, constructors, non-setter methods and properties.<br>
+<b>@SpringBootApplication:</b>it notifies project as spring boot project <br>
+<b>@RestController:</b> it is a convenience annotation for creating Restful controllers. <br>
+<b>@RequestMapping:</b> it is one of the most common annotation used in Spring Web applications. This annotation maps HTTP requests to handler methods of MVC and REST controllers. In this post, you'll see how versatile the @RequestMapping annotation is when used to map Spring MVC controller methods.<br>
+<b>@Controller:</b> it annotation based approach where you don’t need to extend any base class to express request mappings, request input parameters, exception handling, and more. @Controller is similar annotation which mark a class as request handler. <br>
+<b>@GetMapping:</b> it is specialized version of @RequestMapping annotation that acts as a shortcut for @RequestMapping(method = RequestMethod.GET). @GetMapping annotated methods handle the HTTP GET requests matched with given URI expression <br>
+<b>@PostMapping</b>:it is specialized version of @RequestMapping annotation that acts as a shortcut for @RequestMapping(method = RequestMethod.POST). @PostMapping annotated methods handle the HTTP POST requests matched with given URI expression. <br>
+<b>@PutMapping :</b> it is an annotation for mapping HTTP PUT requests onto specific handler methods. @PutMapping is a composed annotation that acts as a shortcut for @RequestMapping(method = RequestMethod.PUT) <br>
+<b>@DeleteMapping:</b> it is an annotation for mapping HTTP DELETE requests onto specific handler methods.@DeleteMapping is a composed annotation that acts as a shortcut for @RequestMapping(method = RequestMethod.DELETE). <br>
+<b>@Document:</b> it identifies a domain object to be persistented to database(mongoDB) <br>
+<b>@Repository:</b> it is a Spring annotation that indicates that the annotated class is a repository. A repository is a mechanism for encapsulating storage, retrieval, and search behavior which emulates a collection of objects. <br>
+<b>@Service:</b> it is an operation offered as an interface that stands alone in the model with no encapsulated state. <br>
 <h3>Prerequisites</h3>
 mongodb and intellij or eclispse should be installed in system. <br>
   link to download mongodb -> <a href="https://www.mongodb.com/download-center/community">https://www.mongodb.com/download-center/community</a> <br>
