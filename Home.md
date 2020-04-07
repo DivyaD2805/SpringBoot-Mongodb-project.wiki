@@ -9,9 +9,9 @@ We take an opinionated view of the Spring platform and third-party libraries so 
 Most Spring Boot applications need minimal Spring configuration.<br>
 <h3>Prerequisites</h3>
 mongodb and intellij or eclispse should be installed in system. <br>
-  link to download mongodb -> https://www.mongodb.com/download-center/community <br>
-  link to download intellij -> https://www.jetbrains.com/idea/download/#section=windows <br>
-  link to download eclipse -> https://www.eclipse.org/downloads <br>
+  link to download mongodb -> <a href="https://www.mongodb.com/download-center/community">https://www.mongodb.com/download-center/community</a> <br>
+  link to download intellij -> <a href="https://www.jetbrains.com/idea/download/#section=windows">https://www.jetbrains.com/idea/download/#section=windows</a> <br>
+  link to download eclipse -> <a href="https://www.eclipse.org/downloads">https://www.eclipse.org/downloads</a> <br>
 <h2>STEPS</h2>
 <b>step 1</b>: The above mentioned prerequisites should be present.
 <b>step 2</b>: spring plugin should be installed in your selected editor <br>
@@ -239,15 +239,15 @@ public class StudentController {
 
  <h3>1. In Web Browser</h3>
 url ->  <a href="http://localhost:8080/student/">http://localhost:8080/student/</a><br>
-For Post -> http://localhost:8080/student/create?firstName=nithya&lastName=VC&age=21&sem=6&sec=A&usn=1js17is041 <br>
-For Update -> http://localhost:8080/student/update?firstName=divya&lastName=A&age=100&sem=8&sec=Z&usn=1js17is010 <br>
-For delete -> http://localhost:8080/student/delete?firstName=divya <br>
-For get -> http://localhost:8080/student/ <br>
-For getting by firstname -> http://localhost:8080/student/firstname/nith <br> <br>
+For Post -> <a href="http://localhost:8080/student/create?firstName=nithya&lastName=VC&age=21&sem=6&sec=A&usn=1js17is041">http://localhost:8080/student/create?firstName=nithya&lastName=VC&age=21&sem=6&sec=A&usn=1js17is041</a><br>
+For Update -><a href="http://localhost:8080/student/update?firstName=divya&lastName=A&age=100&sem=8&sec=Z&usn=1js17is010">http://localhost:8080/student/update?firstName=divya&lastName=A&age=100&sem=8&sec=Z&usn=1js17is010</a> <br>
+For delete -> <a href="http://localhost:8080/student/delete?firstName=divya">http://localhost:8080/student/delete?firstName=divya</a> <br>
+For get -> <a href="http://localhost:8080/student/">http://localhost:8080/student/</a> <br>
+For getting by firstname -> <a href="http://localhost:8080/student/firstname/nith">http://localhost:8080/student/firstname/nith</a> <br> <br>
 
  <h3>2. In Postman</h3>
-url -> http://localhost:8080/student/ <br>
-For Post : url -> http://localhost:8080/student/ <br>
+url -> <a href="http://localhost:8080/student/">http://localhost:8080/student/</a> <br>
+For Post : url -> <a href="http://localhost:8080/student/">http://localhost:8080/student/"</a> <br>
            Body -> <pre><code>{
 	"firstName":"randy",
 	"lastName":"D",
@@ -257,7 +257,7 @@ For Post : url -> http://localhost:8080/student/ <br>
 	"usn":"1js17is001"
 	}
 </code></pre>
-For Put : url -> http://localhost:8080/student/1js17is001 <br>
+For Put : url -> <a href="http://localhost:8080/student/1js17is001">http://localhost:8080/student/1js17is001</a> <br>
           Body -> <pre><code>
         {
 	"firstName":"randy",
@@ -267,12 +267,12 @@ For Put : url -> http://localhost:8080/student/1js17is001 <br>
 	"sec":"A"
         }
 </code></pre>
-For Delete(deleting by usn) : url -> http://localhost:8080/student/usn/1js17is001 <br>
-For Delete(deleting by firstname) : url -> http://localhost:8080/student/firstname/nith <br>
-For Delete(deleting all record) : url -> http://localhost:8080/student/ <br>
-For Get (getting by firstname) : url -> http://localhost:8080/student/firstname/nithya <br>
-For Get (getting by usn) : url -> http://localhost:8080/student/usn/1js17is041 <br>
-For Get (getting all records) : url -> //localhost:8080/student/ <br>
+For Delete(deleting by usn) : url -> <a href="http://localhost:8080/student/usn/1js17is001">http://localhost:8080/student/usn/1js17is001</a> <br>
+For Delete(deleting by firstname) : url -> <a href="http://localhost:8080/student/firstname/nith">http://localhost:8080/student/firstname/nith</a><br>
+For Delete(deleting all record) : url -> <a href="http://localhost:8080/student/">http://localhost:8080/student/</a> <br>
+For Get (getting by firstname) : url -> <a href="http://localhost:8080/student/firstname/nithya">http://localhost:8080/student/firstname/nithya</a> <br>
+For Get (getting by usn) : url -> <a href="http://localhost:8080/student/usn/1js17is041">http://localhost:8080/student/usn/1js17is041</a><br>
+For Get (getting all records) : url -> <a href="http://localhost:8080/student/">http://localhost:8080/student/</a><br>
 
   
 
